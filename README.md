@@ -1,7 +1,8 @@
 ## Free Pixel Art Icon Collection — Gnu Materials
 A collection of hand-drawn pixel art icons designed for indie game development.
+2,500+ hand-drawn icons in 49 free sets — counting each subject once, not counting size or outline variants.
 Available for free download, these icons come in full-color PNG format and are offered in three consistent sizes: 16x16, 24x24, and 32x32 pixels, keeping the same look across all three sizes.
-No AI-generated content is used. 49 sets / 2,500+ icons, all drawn by hand since 2016. No AI-generated content.
+No AI-generated content is used. Since 2016, every single icon has been drawn by hand, one pixel at a time.
 
 ## License
 Free sets may be used in commercial and non-commercial games.
