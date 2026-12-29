@@ -63,3 +63,17 @@ or use them to train AI models.
 | Unique Foodstuff Pack | 2026 | 50 | 16x16, 24x24, 32x32 | ![Unique Foodstuff Pack](previews/Unique_Vegetable_EN.png) | [ZIP](downloads/Unique_Vegetable_EN.zip) |
 | Korean Dishes Pack | 2026 | 50 | 16x16, 24x24, 32x32 | ![Korean Dishes Pack](previews/Koreandishes_Pack_EN.png) | [ZIP](downloads/Koreandishes_Pack_EN.zip) |
 | Chinesedishes Pack | 2026 | 50 | 16x16, 24x24, 32x32 | ![Chinesedishes Pack](previews/Chinesedishes_Pack_EN.png) | [ZIP](downloads/Chinesedishes_Pack_EN.zip) |
+
+## Want more?
+
+This free sample is just a taste. The paid sets are much bigger —
+160 icons per set, drawn to keep the same look across
+16x16 / 24x24 / 32x32, across 80+ themes: food, weapons, potions,
+gems, tools, and more.
+
+Browse the full catalog (English, searchable):
+https://damagedgold.cloudfree.jp/index.php?lang=en
+
+Paid sets are sold on BOOTH: https://damagedgold.booth.pm/
+(English descriptions are planned; the BOOTH interface itself
+can already be switched to English.)
